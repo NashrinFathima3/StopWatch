@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="stopwatch-container">
+
+        <div class="stopwatch-card">
+
+            <p class="small-title">TIME TRACKER</p>
+
+            <h1>STOPWATCH</h1>
+
+            <div class="timer">
+                <span id="minutes">00</span>
+                <span class="separator">:</span>
+                <span id="seconds">00</span>
+                <span class="separator">:</span>
+                <span id="milliseconds">00</span>
+            </div>
+
+            <div class="labels">
+                <span>MIN</span>
+                <span>SEC</span>
+                <span>MS</span>
+            </div>
+
+            <div class="buttons">
+
+                <button id="startBtn" class="start-btn">
+                    Start
+                </button>
+
+                <button id="pauseBtn" class="pause-btn">
+                    Pause
+                </button>
+
+                <button id="resetBtn" class="reset-btn">
+                    Reset
+                </button>
+
+            </div>
+
+            <p class="status" id="status">
+                Ready to start
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

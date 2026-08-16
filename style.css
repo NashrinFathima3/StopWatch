@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at top left, #243b55, transparent 40%),
+        radial-gradient(circle at bottom right, #141e30, transparent 40%),
+        #080c14;
+
+    color: white;
+}
+
+
+/* Main Container */
+
+.stopwatch-container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* Stopwatch Card */
+
+.stopwatch-card {
+    width: 520px;
+    padding: 55px 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 28px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.5);
+
+    transition: transform 0.3s ease;
+}
+
+.stopwatch-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Small Heading */
+
+.small-title {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #aab4c3;
+    margin-bottom: 12px;
+}
+
+
+/* Main Heading */
+
+h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+
+/* Timer */
+
+.timer {
+    font-size: 70px;
+    font-weight: bold;
+    letter-spacing: 5px;
+
+    margin-bottom: 8px;
+
+    font-variant-numeric: tabular-nums;
+}
+
+.separator {
+    opacity: 0.5;
+}
+
+
+/* Timer Labels */
+
+.labels {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: #8d99aa;
+
+    margin-bottom: 40px;
+}
+
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    outline: none;
+
+    padding: 14px 25px;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+
+/* Start Button */
+
+.start-btn {
+    background: white;
+    color: #111827;
+
+    box-shadow:
+        0 8px 25px rgba(255, 255, 255, 0.15);
+}
+
+
+/* Pause Button */
+
+.pause-btn {
+    background: #263246;
+    color: white;
+}
+
+
+/* Reset Button */
+
+.reset-btn {
+    background: transparent;
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+
+/* Status */
+
+.status {
+    margin-top: 30px;
+
+    font-size: 13px;
+
+    color: #8995a8;
+
+    transition: color 0.3s ease;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .stopwatch-card {
+        width: 100%;
+        padding: 40px 20px;
+        border-radius: 22px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .timer {
+        font-size: 45px;
+        letter-spacing: 3px;
+    }
+
+    .labels {
+        gap: 40px;
+        margin-bottom: 30px;
+    }
+
+    button {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 380px) {
+
+    .timer {
+        font-size: 36px;
+    }
+
+    .labels {
+        gap: 30px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
